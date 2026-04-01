@@ -1,0 +1,9 @@
+<div [ngClass]="todoService.theme()">
+  <h2>📝 ჩემი დავალებები</h2>
+
+  <div style="display: flex; gap: 10px; justify-content: center; margin-bottom: 20px">
+    <input [(ngModel)]="newTodo" placeholder="დავალება..." style="flex: 1; max-width: 300px" />
+    <button (click)="add()" style="background: #4caf50">➕ დამატება</button>
+    <button (click)="changeTheme()" style="font-size: 24px; padding: 8px 12px">🎨</button>
+  </div>
+</div>
